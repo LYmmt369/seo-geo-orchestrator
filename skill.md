@@ -9,7 +9,7 @@
 ┌─────────────────────────────────────────────────────────┐
 │                    SEO/GEO/AEO 架构                      │
 ├─────────────────────────────────────────────────────────┤
-│  SEO  │ 传统搜索引擎 (Google/百度/Bing/ DuckDuckGo)      │
+│  SEO  │ 传统搜索引擎 (Google/百度/Bing/DuckDuckGo)       │
 │  GEO  │ 生成式AI引擎 (ChatGPT/Claude/Perplexity/Gemini)  │
 │  AEO  │ 答案引擎 (Wiki/知识图谱/AI Direct Answer)        │
 ├─────────────────────────────────────────────────────────┤
@@ -30,30 +30,25 @@
 
 ### Phase 2: 策略生成
 ```
-analysis_agents/keyword_agent.py     → 关键词挖掘 + 竞品分析
-analysis_agents/geo_agent.py          → GEO 机会识别
-analysis_agents/platform_agent.py     → 平台特定规则
+agents/keyword_agent.md     → 关键词挖掘 + 竞品分析
+agents/geo_agent.md          → GEO 机会识别
 ```
 
 ### Phase 3: 内容生成
 ```
-content_agents/writer_agent.py        → 内容创作
-content_agents/optimizer_agent.py     → SEO/GEO 优化
-content_agents/format_agent.py        → 格式适配
+agents/orchestrator.md       → 内容创作指导
+agents/geo_agent.md          → SEO/GEO 优化
 ```
 
 ### Phase 4: 发布与追踪
 ```
-delivery_agents/publisher_agent.py    → 多平台发布
-delivery_agents/analytics_agent.py    → 效果追踪
+agents/vseo_agent.md         → 多平台发布优化
 ```
 
 ### Phase 5: 用户反馈循环
 ```
-feedback/
-  ├── user_profile.json      → 用户偏好学习
-  ├── performance_metrics.json → 效果数据
-  └── optimization_log.json   → 优化历史
+agents/feedback_agent.md      → 用户偏好学习
+data/user_profile_template.json → 用户画像模板
 ```
 
 ## TOKEN 节省策略

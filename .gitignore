@@ -1,0 +1,27 @@
+# User data (avoid committing personal preferences)
+data/user_profile.json
+data/cache/
+data/performance_metrics.json
+data/optimization_log.json
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Editor directories and files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.classpath
+.settings/
+
+# Logs
+*.log

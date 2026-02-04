@@ -250,16 +250,16 @@ function adaptPrompt(basePrompt, platform) {
 ## 7. 可扩展性
 
 ### 7.1 添加新平台
-1. 在 `agents/platform_agent.py` 添加平台规则
+1. 在 `agents/vseo_agent.md` 添加平台规则
 2. 在 `templates/` 添加平台格式模板
-3. 更新 platform_capabilities 配置
+3. 更新平台能力配置
 
 ### 7.2 添加新行业
-1. 在 `data/industries/` 添加行业配置
-2. 在 `templates/industries/` 添加行业模板
+1. 在 `templates/industry_templates.json` 添加行业配置
+2. 在 `templates/content_templates.json` 添加内容模板
 3. 更新行业关键词词典
 
 ### 7.3 添加新 Agent
-1. 在 `agents/` 创建新 Agent 文件
-2. 在 orchestrator 注册新 Agent
+1. 在 `agents/` 创建新 Agent `.md` 文件
+2. 在 `agents/orchestrator.md` 注册新 Agent
 3. 定义调用条件和 TOKEN 成本

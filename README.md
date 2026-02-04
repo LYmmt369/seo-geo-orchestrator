@@ -75,7 +75,7 @@ seo-orchestrator/
 ### GEO 优化 (AI 引擎)
 ```
 "让我的内容在 ChatGPT 搜索中更容易被推荐"
-"优化这段内容，让 Perplexium 更容易引用"
+"优化这段内容，让 Perplexity 更容易引用"
 ```
 
 ### 视频 SEO
