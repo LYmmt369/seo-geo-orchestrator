@@ -262,16 +262,16 @@ function adaptPrompt(basePrompt, platform) {
 ```python
 def identify_industry(user_input):
     # 用户直接描述
-    if "我是做" in user_input:
-        extract_industry_from_description()
+    if "我是做" in user_input or "我的业务" in user_input:
+        return extract_industry_from_description(user_input)
 
     # 从内容推断
     elif has_content_samples(user_input):
-        infer_industry_from_content()
+        return infer_industry_from_content(user_input)
 
     # 询问确认
     else:
-        ask_for_industry_confirmation()
+        return ask_for_industry_confirmation()
 ```
 
 **2. 模板匹配层**
@@ -294,29 +294,32 @@ def select_strategy(industry, content_type):
 ```python
 def learn_industry_characteristics(industry, interactions):
     # 记录行业特征
-    extract_keywords_specific_to_industry()
+    extract_industry_keywords(industry)
 
     # 记录内容偏好
-    learn_content_patterns_for_industry()
+    learn_content_patterns(industry)
 
-    # 生成个性化模板
+    # 生成个性化模板 (可选优化)
     if interactions > threshold:
         save_industry_template(industry)
 ```
 
 ## 7. 可扩展性
 
-### 7.1 添加新平台
+### 7.1 添加新平台 (可选优化)
 1. 在 `agents/vseo_agent.md` 添加平台规则
 2. 在 `templates/` 添加平台格式模板
 3. 更新平台能力配置
 
-### 7.2 添加新行业
+### 7.2 添加预设模板 (可选优化，非必需)
+
+**注意**: 系统已支持任何行业通过自然语言自动适配，以下步骤仅为优化高频场景时使用。
+
 1. 在 `templates/industry_templates.json` 添加行业配置
 2. 在 `templates/content_templates.json` 添加内容模板
 3. 更新行业关键词词典
 
-### 7.3 添加新 Agent
+### 7.3 添加新 Agent (可选)
 1. 在 `agents/` 创建新 Agent `.md` 文件
-2. 在 `agents/orchestrator.md` 注册新 Agent
+2. 在 `skill.md` 的 Agent 调度部分注册新 Agent
 3. 定义调用条件和 TOKEN 成本

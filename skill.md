@@ -47,11 +47,10 @@
 
 #### 分析层
 - `keyword_agent` - 关键词挖掘与分析
-- `geo_scanner` - GEO 机会识别
-- `platform_agent` - 平台规则适配
+- `geo_agent` - GEO 机会识别
 
 #### 内容层
-- `orchestrator` - 内容创作指导
+- `orchestrator` - 主编排协调
 - `geo_agent` - SEO/GEO/AEO 优化
 
 #### 交付层
