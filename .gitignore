@@ -4,6 +4,13 @@ data/cache/
 data/performance_metrics.json
 data/optimization_log.json
 
+# Cache files
+*.cache
+__pycache__/
+
+# Log files
+*.log
+
 # OS generated files
 .DS_Store
 .DS_Store?
