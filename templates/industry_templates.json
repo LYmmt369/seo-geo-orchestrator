@@ -1,0 +1,115 @@
+{
+  "tech": {
+    "name": "科技/软件",
+    "tone": "专业、前沿、简洁",
+    "keywords": ["AI", "自动化", "效率", "工具", "开发"],
+    "geo_focus": ["如何", "教程", "最佳实践", "对比"],
+    "structure": "问题 → 分析 → 解决方案",
+    "common_questions": [
+      "如何使用 {tool}",
+      "{tool} vs {alternative}",
+      "{tool} 最佳实践",
+      "什么是 {concept}"
+    ]
+  },
+
+  "ecommerce": {
+    "name": "电商/零售",
+    "tone": "吸引、紧迫、可信",
+    "keywords": ["价格", "优惠", "购买", "评测", "推荐"],
+    "geo_focus": ["推荐", "评价", "对比", "值得买"],
+    "structure": "需求 → 产品介绍 → 优惠 → 行动号召",
+    "common_questions": [
+      "值得买吗",
+      "和 {product} 哪个好",
+      "{product} 优惠",
+      "{product} 真实评价"
+    ]
+  },
+
+  "education": {
+    "name": "教育/培训",
+    "tone": "鼓励、专业、易懂",
+    "keywords": ["学习", "教程", "课程", "技能", "方法"],
+    "geo_focus": ["如何学习", "入门", "教程", "方法"],
+    "structure": "现状 → 方法 → 步骤 → 资源",
+    "common_questions": [
+      "如何学习 {skill}",
+      "{skill} 入门教程",
+      "学好 {skill} 需要多久",
+      "最好的 {skill} 课程"
+    ]
+  },
+
+  "health": {
+    "name": "健康/医疗",
+    "tone": "谨慎、专业、科学",
+    "keywords": ["健康", "方法", "建议", "科学", "研究"],
+    "geo_focus": ["是否有效", "科学依据", "医生建议", "注意事项"],
+    "structure": "现象 → 科学依据 → 建议 → 免责声明",
+    "disclaimer_required": true,
+    "common_questions": [
+      "{method} 有效吗",
+      "如何改善 {condition}",
+      "{condition} 的原因",
+      "医生建议"
+    ]
+  },
+
+  "finance": {
+    "name": "金融/投资",
+    "tone": "谨慎、数据驱动、专业",
+    "keywords": ["投资", "收益", "风险", "策略", "分析"],
+    "geo_focus": ["分析", "预测", "策略", "风险评估"],
+    "structure": "市场 → 分析 → 策略 → 风险提示",
+    "disclaimer_required": true,
+    "common_questions": [
+      "{asset} 投资价值",
+      "如何投资 {asset}",
+      "{asset} 风险",
+      "投资策略建议"
+    ]
+  },
+
+  "lifestyle": {
+    "name": "生活/时尚",
+    "tone": "轻松、潮流、实用",
+    "keywords": ["搭配", "技巧", "推荐", "流行", "实用"],
+    "geo_focus": ["推荐", "技巧", "搭配", "指南"],
+    "structure": "场景 → 问题 → 解决方案 → 案例",
+    "common_questions": [
+      "如何 {action}",
+      "{item} 搭配",
+      "推荐 {category}",
+      "{category} 技巧"
+    ]
+  },
+
+  "b2b": {
+    "name": "B2B/企业服务",
+    "tone": "专业、可信、价值导向",
+    "keywords": ["解决方案", "效率", "成本", "ROI", "增长"],
+    "geo_focus": ["解决方案", "比较", "选择指南", "实施"],
+    "structure": "挑战 → 解决方案 → ROI → 案例",
+    "common_questions": [
+      "如何解决 {problem}",
+      "{solution} vs {alternative}",
+      "实施 {solution}",
+      "ROI 计算"
+    ]
+  },
+
+  "entertainment": {
+    "name": "娱乐/游戏",
+    "tone": "轻松、有趣、互动",
+    "keywords": ["攻略", "技巧", "推荐", "好玩", "游戏"],
+    "geo_focus": ["攻略", "技巧", "推荐", "好玩"],
+    "structure": "引入 → 攻略/技巧 → 互动 → 预告",
+    "common_questions": [
+      "{game} 攻略",
+      "如何过关 {level}",
+      "好玩的游戏推荐",
+      "{game} 技巧"
+    ]
+  }
+}

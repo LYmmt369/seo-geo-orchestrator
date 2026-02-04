@@ -1,0 +1,176 @@
+{
+  "how_to": {
+    "name": "教程/指南",
+    "seo_template": "如何 {topic} - {year} 完整指南",
+    "geo_template": "{topic} 教程: 从入门到精通",
+    "structure": [
+      "简介 (1段 - 说明为什么重要)",
+      "前置要求 (可选)",
+      "步骤 (3-7步，每步一个明确行动)",
+      "注意事项 (重要提醒)",
+      "常见问题 (2-3个FAQ)",
+      "总结 (鼓励行动)"
+    ],
+    "youtube": {
+      "title": "{topic} 教程 - {time}分钟学会",
+      "description": "本视频教你 {topic}\\n\\n时间戳:\\n00:00 简介\\n{timestamps}\\n\\n相关: {related}",
+      "tags": ["{topic}", "教程", "指南", "入门", "技巧"]
+    },
+    "douyin": {
+      "title": "{topic}? 这就教你! #{category}",
+      "hashtags": ["#{topic}", "#教程", "#技巧", "#干货"]
+    }
+  },
+
+  "comparison": {
+    "name": "对比/评测",
+    "seo_template": "{A} vs {B}: 2025年详细对比",
+    "geo_template": "{A} 和 {B} 的区别是什么",
+    "structure": [
+      "概述 (两者简介)",
+      "对比维度 (3-5个关键维度)",
+      "详细对比 (表格形式)",
+      "适用场景 (谁选A，谁选B)",
+      "结论 (推荐建议)"
+    ],
+    "youtube": {
+      "title": "{A} vs {B}: 哪个更好? 真实对比",
+      "tags": ["对比", "评测", "{A}", "{B}", "选择"]
+    },
+    "douyin": {
+      "title": "{A} 和 {B} 选哪个? 一分钟告诉你",
+      "hashtags": ["#对比", "#评测", "#选择"]
+    }
+  },
+
+  "listicle": {
+    "name": "列表/推荐",
+    "seo_template": "Top {N} 个 {category} 推荐 - {year}",
+    "geo_template": "最好的 {category} 推荐",
+    "structure": [
+      "引入 (为什么这个列表重要)",
+      "筛选标准 (如何选择的)",
+      "列表 (每项包含: 名称、简介、优缺点、适用场景)",
+      "购买/使用建议",
+      "总结"
+    ],
+    "youtube": {
+      "title": "Top {N} 个 {category} - 真实推荐",
+      "tags": ["推荐", "Top", "{category}", "榜单", "精选"]
+    },
+    "douyin": {
+      "title": "{N}个{category}推荐! 第{N}个绝了!",
+      "hashtags": ["#推荐", "#榜单", "#精选", "#{category}"]
+    }
+  },
+
+  "product_review": {
+    "name": "产品评测",
+    "seo_template": "{product} 真实评测 - 优点/缺点/使用体验",
+    "geo_template": "{product} 值得买吗 真实评价",
+    "structure": [
+      "产品概述",
+      "核心功能 (3-5个)",
+      "使用体验",
+      "优点 (3-5点)",
+      "缺点 (1-3点，诚实)",
+      "适用人群",
+      "价格/购买建议",
+      "总结"
+    ],
+    "youtube": {
+      "title": "{product} 评测: 值得买吗? 真实使用{days}天",
+      "tags": ["评测", "{product}", "真实", "开箱", "体验"]
+    },
+    "douyin": {
+      "title": "{product} 值得买吗? 真实测评",
+      "hashtags": ["#评测", "#真实", "#{product}"]
+    }
+  },
+
+  "problem_solution": {
+    "name": "问题解决方案",
+    "seo_template": "如何解决 {problem} - {N}种有效方法",
+    "geo_template": "{problem} 的解决方案",
+    "structure": [
+      "问题描述 (让读者确认这是他们的问题)",
+      "原因分析 (为什么会出现)",
+      "解决方案 (3-5个方法，从易到难)",
+      "预防措施",
+      "何时寻求专业帮助"
+    ],
+    "youtube": {
+      "title": "{problem} 怎么办? {N}个解决方法",
+      "tags": ["解决方案", "问题", "{problem}", "方法", "技巧"]
+    },
+    "douyin": {
+      "title": "遇到{problem}? 试试这个方法!",
+      "hashtags": ["#解决方案", "#技巧", "#干货"]
+    }
+  },
+
+  "news_announcement": {
+    "name": "新闻/公告",
+    "seo_template": "{topic} 最新动态 - {date}",
+    "geo_template": "{topic} 是什么 最新消息",
+    "structure": [
+      "一句话摘要",
+      "详细内容",
+      "背景/上下文",
+      "影响/意义",
+      "后续/相关"
+    ],
+    "youtube": {
+      "title": "{topic} 最新消息! {highlight}",
+      "tags": ["新闻", "最新", "{topic}", "动态"]
+    },
+    "douyin": {
+      "title": "{topic} 有新动态了! #{category}",
+      "hashtags": ["#新闻", "#最新", "#{topic}"]
+    }
+  },
+
+  "case_study": {
+    "name": "案例研究",
+    "seo_template": "{subject} 案例: 如何 {result}",
+    "geo_template": "{subject} 成功案例分析",
+    "structure": [
+      "背景 (客户/场景简介)",
+      "挑战 (面临的问题)",
+      "解决方案 (采取的行动)",
+      "结果 (具体数据)",
+      "关键经验 (可复制的经验)",
+      "行动建议"
+    ],
+    "youtube": {
+      "title": "{subject} 案例: 从{before}到{after}",
+      "tags": ["案例", "经验", "{subject}", "成功"]
+    },
+    "douyin": {
+      "title": "{subject}是怎么做到的? 真实案例",
+      "hashtags": ["#案例", "#经验", "#成功"]
+    }
+  },
+
+  "definition": {
+    "name": "定义/解释",
+    "seo_template": "什么是 {term} - 完整解释",
+    "geo_template": "{term} 是什么 简单解释",
+    "structure": [
+      "一句话定义",
+      "详细解释",
+      "历史/背景",
+      "重要性/应用",
+      "常见误解",
+      "总结"
+    ],
+    "youtube": {
+      "title": "什么是 {term}? 一分钟懂",
+      "tags": ["解释", "科普", "{term}", "入门"]
+    },
+    "douyin": {
+      "title": "{term} 是什么? 人话版解释",
+      "hashtags": ["#科普", "#知识", "#解释"]
+    }
+  }
+}

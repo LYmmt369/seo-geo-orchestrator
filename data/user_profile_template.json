@@ -1,0 +1,54 @@
+{
+  "version": "1.0",
+  "user_id": "",
+  "created_at": "",
+  "last_updated": "",
+
+  "profile": {
+    "name": "",
+    "industries": {
+      "primary": "",
+      "secondary": [],
+      "confidence": 0
+    },
+    "goals": ["traffic", "ranking", "conversion", "brand"]
+  },
+
+  "preferences": {
+    "content_length": "medium",
+    "writing_style": "professional",
+    "optimization_depth": "standard",
+    "token_budget": "economy",
+    "response_format": "balanced"
+  },
+
+  "platforms": {
+    "primary": [],
+    "secondary": [],
+    "usage_stats": {}
+  },
+
+  "learning": {
+    "successful_patterns": [],
+    "rejected_patterns": [],
+    "keyword_preferences": {
+      "prefers_long_tail": true,
+      "prefers_geo_focused": true,
+      "competitor_tolerance": "medium"
+    },
+    "edit_patterns": []
+  },
+
+  "stats": {
+    "total_requests": 0,
+    "cache_hit_rate": 0,
+    "avg_tokens_per_request": 0,
+    "satisfaction_score": 0
+  },
+
+  "history": {
+    "recent_requests": [],
+    "successful_content": [],
+    "feedback": []
+  }
+}
