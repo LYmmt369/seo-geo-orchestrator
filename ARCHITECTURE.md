@@ -4,12 +4,25 @@
 
 ### 1.1 设计理念
 - **平台无关**: 适配任何 AI 平台 (Claude/GPT/Gemini/其他)
-- **行业无关**: 通过模板系统适配任何行业
+- **行业无关**: 通过自然语言理解适配任何行业，无需预设
 - **场景全覆盖**: SEO + GEO + AEO + 视频平台
 - **自我进化**: 用户反馈驱动的迭代优化
 - **TOKEN 高效**: 智能缓存 + 增量处理 + 分层调用
 
-### 1.2 核心定义
+### 1.2 核心设计原则
+
+**模板是示例，不是限制**
+
+预设行业/内容模板仅作为参考起点。系统通过自然语言理解动态适配任何行业和场景：
+
+```
+用户描述 → 自然语言理解 → 行业/场景识别 → 策略生成
+                ↓
+           如果有匹配模板 → 直接应用 (节省 TOKEN)
+           如果无匹配模板 → AI 动态生成适配策略
+```
+
+### 1.3 核心定义
 
 | 类型 | 全称 | 目标 | 代表平台 |
 |------|------|------|----------|
@@ -242,10 +255,54 @@ function adaptPrompt(basePrompt, platform) {
 ```
 
 ### 6.2 行业适配
-通过模板系统实现行业无关性:
-- 每个行业一套关键词词典
-- 每个行业一套内容模板
-- 运行时动态加载
+
+系统通过自然语言理解实现真正的行业无关性：
+
+**1. 行业识别层**
+```python
+def identify_industry(user_input):
+    # 用户直接描述
+    if "我是做" in user_input:
+        extract_industry_from_description()
+
+    # 从内容推断
+    elif has_content_samples(user_input):
+        infer_industry_from_content()
+
+    # 询问确认
+    else:
+        ask_for_industry_confirmation()
+```
+
+**2. 模板匹配层**
+```python
+def select_strategy(industry, content_type):
+    # 检查预设模板
+    if has_template(industry, content_type):
+        return apply_template()  # ~500 TOKEN
+
+    # 寻找相似行业
+    elif has_similar_industry(industry):
+        return adapt_from_similar()  # ~1000 TOKEN
+
+    # 全新行业 - 纯 AI 生成
+    else:
+        return generate_adaptive_strategy()  # ~2000 TOKEN
+```
+
+**3. 学习层**
+```python
+def learn_industry_characteristics(industry, interactions):
+    # 记录行业特征
+    extract_keywords_specific_to_industry()
+
+    # 记录内容偏好
+    learn_content_patterns_for_industry()
+
+    # 生成个性化模板
+    if interactions > threshold:
+        save_industry_template(industry)
+```
 
 ## 7. 可扩展性
 
