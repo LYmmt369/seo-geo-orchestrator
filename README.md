@@ -55,7 +55,7 @@
 ```
 seo-orchestrator/
 ├── README.md                   # 本文件
-├── skill.md                    # SKILL 主入口（供AI读取）
+├── SKILL.md                    # SKILL 主入口（供AI读取）
 ├── ARCHITECTURE.md             # 架构设计文档
 ├── agents/                     # Agent 提示词模块
 ├── templates/                  # 预设模板（供参考）
