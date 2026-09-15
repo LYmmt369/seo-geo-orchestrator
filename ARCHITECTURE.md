@@ -321,5 +321,5 @@ def learn_industry_characteristics(industry, interactions):
 
 ### 7.3 添加新 Agent (可选)
 1. 在 `agents/` 创建新 Agent `.md` 文件
-2. 在 `skill.md` 的 Agent 调度部分注册新 Agent
+2. 在 `SKILL.md` 的 Agent 调度部分注册新 Agent
 3. 定义调用条件和 TOKEN 成本
