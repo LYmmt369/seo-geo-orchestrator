@@ -59,6 +59,8 @@
 
 ## 3. Agent 模块设计
 
+说明：下表是逻辑职责划分。仓库中实际的提示词文件为 `agents/orchestrator.md`、`agents/keyword_agent.md`、`agents/geo_agent.md`、`agents/vseo_agent.md`、`agents/feedback_agent.md`、`agents/token_optimizer.md`；Crawler Policy、Eligibility、Fact-check、Measurement 等职责由 orchestrator 与 geo_agent 的清单承载，不是独立文件。
+
 ### 3.1 分析层
 
 #### Keyword/Intent Agent
@@ -114,7 +116,8 @@
   "target_platforms": ["google", "chatgpt", "youtube"],
   "crawler_policy": { "training": "disallow", "ai_search": "allow" },
   "writing_style": "professional",
-  "rules_baseline": "2026-12-17"
+  "rules_baseline": "2026-12-17",
+  "version": "1.1"
 }
 ```
 

@@ -71,7 +71,9 @@ seo-orchestrator/
 ├── ARCHITECTURE.md             # 架构设计文档
 ├── CHANGELOG.md                # 版本变更记录
 ├── SECURITY.md                 # 安全政策
-├── agents/                     # Agent 提示词模块
+├── LICENSE                     # MIT 许可证
+├── .gitignore                  # 本地数据与缓存忽略规则
+├── agents/                     # Agent 提示词模块（orchestrator/keyword/geo/vseo/feedback/token）
 ├── templates/                  # 预设模板（供参考）
 ├── examples/                   # 示例
 └── data/                       # 数据文件模板
@@ -122,7 +124,7 @@ A: `git pull`，仓库：https://github.com/LYmmt369/seo-orchestrator
 
 ## 版本信息
 
-- **当前版本**: v1.0.0
+- **当前版本**: v1.1.0
 - **最后更新**: 2026-12-17
 - **状态**: 活跃开发中
 
@@ -132,7 +134,7 @@ A: `git pull`，仓库：https://github.com/LYmmt369/seo-orchestrator
 
 ## 许可证
 
-MIT License - 详见 [LICENSE](LICENSE)（如仓库未包含 LICENSE 文件，请维护者补充）
+MIT License - 详见 [LICENSE](LICENSE)
 
 ---
 

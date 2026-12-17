@@ -1,54 +1,43 @@
 {
-  "version": "1.0",
-  "user_id": "",
+  "version": "1.1",
+  "rules_baseline": "2026-12-17",
   "created_at": "",
   "last_updated": "",
-
   "profile": {
-    "name": "",
     "industries": {
       "primary": "",
-      "secondary": [],
-      "confidence": 0
+      "secondary": []
     },
-    "goals": ["traffic", "ranking", "conversion", "brand"]
+    "goals": [
+      "traffic",
+      "conversion",
+      "brand",
+      "citation_visibility"
+    ]
   },
-
   "preferences": {
     "content_length": "medium",
     "writing_style": "professional",
     "optimization_depth": "standard",
-    "token_budget": "economy",
     "response_format": "balanced"
   },
-
   "platforms": {
     "primary": [],
-    "secondary": [],
-    "usage_stats": {}
+    "secondary": []
   },
-
+  "crawler_policy": {
+    "training": "",
+    "ai_search": "",
+    "user_triggered": ""
+  },
   "learning": {
     "successful_patterns": [],
     "rejected_patterns": [],
     "keyword_preferences": {
-      "prefers_long_tail": true,
-      "prefers_geo_focused": true,
-      "competitor_tolerance": "medium"
-    },
-    "edit_patterns": []
+      "prefers_long_tail": null,
+      "competitor_tolerance": ""
+    }
   },
-
-  "stats": {
-    "total_requests": 0,
-    "cache_hit_rate": 0,
-    "avg_tokens_per_request": 0,
-    "satisfaction_score": 0
-  },
-
-  "history": {
-    "recent_requests": [],
-    "successful_content": [],
-    "feedback": []
-  }
+  "citation_samples": [],
+  "notes": "仅本地保存，默认不上传、不入仓库。不记录个人身份信息、密钥、客户原文。统计字段只填真实记录，无记录留空。"
 }

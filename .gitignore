@@ -3,12 +3,13 @@ data/user_profile.json
 data/cache/
 data/performance_metrics.json
 data/optimization_log.json
+data/citation_samples.json
 
 # Cache files
 *.cache
 __pycache__/
 
-# Log files
+# Logs
 *.log
 
 # OS generated files
@@ -29,6 +30,3 @@ Thumbs.db
 .project
 .classpath
 .settings/
-
-# Logs
-*.log
