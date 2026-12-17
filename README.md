@@ -48,6 +48,10 @@
 
 ---
 
+## GEO 平台矩阵（v1.2.0 新增）
+
+覆盖 Google AI Overviews/AI Mode、ChatGPT Search、Perplexity、Microsoft Copilot/Bing、Claude、Grok/X、Kimi、豆包/DeepSeek/通义千问/文心、腾讯混元，逐平台列明爬虫 token、引用机制（官方口径）、发布者控制、真正有帮助的做法与已被证伪的说法，并标注证据分级。完整矩阵见 SKILL.md 与 agents/geo_agent.md。要点：llms.txt 非标准且无引用效应证据；结构化数据助解析不独立产生引用；品牌第三方提及与事实一致性比刷提及重要；Grok 与多数国产 AI 无官方爬虫指南，网传 UA 不得当规则。
+
 ## 核心功能
 
 | 功能 | 说明 | 局限 |
@@ -65,7 +69,7 @@
 ## 文件结构
 
 ```
-seo-orchestrator/
+seo-geo-orchestrator/
 ├── README.md                   # 本文件
 ├── SKILL.md                    # SKILL 主入口（供 AI 读取，含规则基线）
 ├── ARCHITECTURE.md             # 架构设计文档
@@ -118,13 +122,13 @@ A: 不因 AI 生成而处罚。违规的是以操纵排名或 AI 回答为目的
 A: Google Search Console（含生成式 AI 表现报告）、Bing Webmaster Tools AI Performance、站点分析与服务器日志；AI 引用用固定问题集定期抽样，并记录日期与平台。
 
 **Q: 如何获取最新版本？**
-A: `git pull`，仓库：https://github.com/LYmmt369/seo-orchestrator
+A: `git pull`，仓库：https://github.com/LYmmt369/seo-geo-orchestrator
 
 ---
 
 ## 版本信息
 
-- **当前版本**: v1.1.0
+- **当前版本**: v1.2.0
 - **最后更新**: 2026-12-17
 - **状态**: 活跃开发中
 

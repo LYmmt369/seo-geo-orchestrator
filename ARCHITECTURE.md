@@ -117,7 +117,7 @@
   "crawler_policy": { "training": "disallow", "ai_search": "allow" },
   "writing_style": "professional",
   "rules_baseline": "2026-12-17",
-  "version": "1.1"
+  "version": "1.2"
 }
 ```
 
@@ -135,6 +135,10 @@
 ```
 
 不记录个人身份信息、密钥、客户原文。示例数据必须标注为合成示例。
+
+### GEO 平台矩阵维护
+
+GEO Readiness 与 Crawler Policy 模块共用 SKILL.md 的各主流 AI 平台 GEO 矩阵作为唯一事实源，逐平台记录爬虫 token、引用机制、发布者控制与证据分级。平台规则变更时先更新矩阵并标注核对日期，再同步 agents/geo_agent.md，禁止在各模块里维护互相矛盾的平台说法。无官方指南的平台（Grok、豆包、DeepSeek、通义千问、文心）必须显式标注，不得用第三方 UA 表填充。
 
 ## 5. 规则基线维护
 

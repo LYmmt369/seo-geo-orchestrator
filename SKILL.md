@@ -68,6 +68,30 @@ AI 辅助本身不违规。违规的是目的与规模：以操纵为目的、�
 - 放行对应搜索爬虫是被引用的前提；训练爬虫可按用户意愿单独拦截。
 - 不要承诺任何平台的引用率；用固定问题集定期抽样记录，标注日期、平台与问题原文。
 
+### 各主流 AI 平台 GEO 矩阵（2026-12-17 核对）
+
+> 证据分级：= 平台官方文档或公告；= 独立研究或转述，未经平台确认；= 平台未公布爬虫或引用规则，不得把网传 UA 当官方规则。任何平台都不保证引用，付费合作不等于引用排名。
+
+| 平台 | 爬虫与控制 token | 引用如何产生与展示 | 发布者能控制什么 | 真正有帮助 | 已被证伪或无依据 |
+|---|---|---|---|---|---|
+| Google AI Overviews / AI Mode / Gemini | Googlebot（搜索）；Google-Extended 为用途 token，控制训练与 Gemini grounding，不影响 Search 排名 | 核心排名系统 + RAG grounding + query fan-out；页面须已索引、可展示摘要、站点未在 Search Console 关闭生成式 AI 功能 | Search Console 生成式 AI 开关、nosnippet/max-snippet、robots.txt | 非商品化原创内容、清晰标题与可见文本、与正文一致的结构化数据、准确的本地与商品数据 | llms.txt、内容切块、AI 专用改写、AI 专用 schema、刷虚假品牌提及 |
+| ChatGPT Search | OAI-SearchBot（搜索索引）、GPTBot（训练）、ChatGPT-User（用户触发抓取）；三者独立设置 | 第三方搜索供应商 + OAI-SearchBot 索引 + 合作伙伴内容；按意图、相关性、时效选源；引用分内联引用与 Sources 面板，内联才支撑具体论断 | robots.txt 放行 OAI-SearchBot、WAF/CDN 放行官方 IP 段；robots 变更约 24 小时生效；屏蔽 GPTBot 不影响搜索 | 公开可抓取、答案前置、可引用段落、实体事实一致 | 买引用、付费合作保证排名；引用归因不保证准确，须抽查 |
+| Perplexity | PerplexityBot（搜索，尊重 robots，不用于训练）、Perplexity-User（用户触发，一般不尊重 robots） | 实时检索自有索引，文档拆为自包含片段逐段排名，答案带编号引用；未公布引用因子与权重 | robots.txt 与防火墙放行 PerplexityBot 及官方 IP 段 | 可抓取、段落自包含、具体数字与日期、引用一手来源、新鲜度 | Publishers' Program 买引用（官方未称其影响引用选择）；保证引用 |
+| Microsoft Copilot / Bing | bingbot；无独立 Copilot 爬虫。2026-10-30 公布 AI Training 与 AI Grounding 偏好，2027-02-01 起生效，NOARCHIVE/NOCACHE 语义 2027-03-01 迁移 | Copilot 与 Bing AI 摘要共用 Bing 抓取、索引与排名基础；AI Performance 报告（2026-02-10 公开预览）统计引用、被引页面、grounding queries 与 Citation Share | Bing Webmaster Tools 验证、IndexNow、页面级 ai-grounding 偏好（无站点级 robots 写法）、ai-training 偏好 | 先被 Bing 索引、页面事实清晰、按 grounding queries 补内容 | 把 Citation Share 当排名系统（官方称其为观察指标）；以为有 Copilot 专用爬虫可放行 |
+| Claude | Claude-SearchBot（搜索索引）、Claude-User（用户触发）、ClaudeBot（训练）；另有 Claude-Agent 托管浏览器标识 | 联网时检索并引用所用页面，引用含 URL、标题与最多 150 字符 cited_text；搜索供应商含 Brave Search、TurboPuffer、Parallel；未公布排名权重 | robots.txt 分别设置三类爬虫；屏蔽 ClaudeBot 不影响被引用 | 放行搜索与用户触发爬虫、在 Brave 可被发现、可引用短句、事实带日期 | llms.txt 支持（Anthropic 未声明读取）；保证被引用 |
+| Grok / X | xAI 未公布爬虫名、UA、IP 段与 robots 态度；GrokBot、xAI-SearchBot 仅见第三方目录 | Web Search 与 X Search 双工具；引用含来源列表与内联引用，来源列表含未被正文引用的页面 | 无官方发布者控制；保持公开可读、X 账号资料与帖子准确；robots 规则只是意愿表达 | 事实写进 HTML 正文、品牌 X 存在感、被主流引擎索引 | 把网传 UA 当官方规则、以为 robots 能可靠屏蔽或放行 Grok |
+| Kimi（月之暗面） | KimiBot（训练）、Kimi-SearchBot（AI 搜索）、Kimi-User（用户触发），各有 IP 列表 | 联网检索后引用来源；引用选择规则未公布 | robots.txt 分开设置训练与搜索 | 放行 Kimi-SearchBot 与 Kimi-User、中文内容结构清晰 | 只放行训练爬虫以为能换引用 |
+| 豆包 / DeepSeek / 通义千问 / 文心 | 截至 2026-11-08 均未公布独立 AI 爬虫；字节公开的是 Bytespider（头条搜索），阿里是 YisouSpider（神马搜索），百度是 Baiduspider | 联网回答依托合作搜索引擎索引与自有内容生态；引用规则未公布 | 放行对应搜索引擎蜘蛛、在高权重中文平台分发同名一致内容 | 被百度、必应、字节、神马索引；知乎、公众号等平台实体一致性 | DeepSeekBot、QwenBot、Doubaobot 等网传 UA 无官方出处，写进 robots 无依据 |
+| 腾讯混元 / 元宝 | HySpider | 联网引用规则未详细公布 | 按官方文档设置 HySpider | 公开可抓取、实体事实一致 | 把第三方 UA 表当官方规则 |
+
+### 跨平台结论（证据分级）
+
+- **llms.txt 非标准**：Google Search 明确不使用、不奖不罚；OpenAI、Anthropic、Perplexity、Microsoft 均未声明搜索爬虫读取。Ahrefs 2026-06 研究（137,210 域名）显示 97% 的 llms.txt 在 2026-05 零请求；SISTRIX 2026-10 引用研究未测得引用效应。可为开发者文档保留，不得当 GEO 手段宣传。
+- **结构化数据**：与可见正文一致的 schema 有助于富结果与机器解析，但无证据表明它独立导致 AI 引用；控制域名权威后 JSON-LD 引用增益不显著（Ahrefs 1,885 页研究）。Product schema 对电商相对更有价值。FAQ 富结果已退役，FAQPage 无展示收益。
+- **品牌与实体提及**：第三方站点上的品牌提及与 AI 可见度相关性高于外链（Ahrefs 75,000 品牌，r=0.664 对 0.218）；跨来源事实一致的品牌更易进入推荐短名单。相关性不是因果，刷虚假提及违反 Google 垃圾政策。
+- **新鲜度与衰减**：AI 引用衰减快于传统排名，引用页面中位半衰期约 11 天（Profound 一年追踪）；时效性内容须真实更新并标注日期，改日期不改内容属欺骗。
+- **测量**：Google Search Console 生成式 AI 报告（2026-08-31 全球推出，2026-12 起含点击与 CTR，无查询词与排名）与 Bing AI Performance 是仅有的官方引用数据；ChatGPT、Perplexity、Claude 无发布者控制台。第三方引用追踪（Profound、Peec、Ahrefs Brand Radar、Otterly、SISTRIX 等）是提示词抽样，结果随问题集与采集方式大幅波动，同一站点不同工具可差数倍；报告须写明提示词集、每题重复次数与采集日期，单次结果不得当结论。
+
 ### 页面体验
 
 - Core Web Vitals 良好阈值（第 75 百分位，移动/桌面分开）：LCP ≤2.5s、INP ≤200ms、CLS ≤0.1。INP 已于 2024-03-12 取代 FID，旧报告中的 FID 指标作废。

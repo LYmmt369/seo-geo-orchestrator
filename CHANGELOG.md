@@ -1,11 +1,20 @@
 # Changelog
 
+## v1.2.0 (2026-12-17) - GEO 平台矩阵与仓库更名
+
+### 新增
+- 各主流 AI 平台 GEO 矩阵：Google AI Overviews/AI Mode、ChatGPT Search、Perplexity、Microsoft Copilot/Bing、Claude、Grok/X、Kimi、豆包/DeepSeek/通义千问/文心、腾讯混元，逐平台列明爬虫 token、引用机制、发布者控制、有效做法与证伪说法，标注证据分级与核对日期
+- 跨平台结论：llms.txt 非标准、结构化数据价值边界、品牌提及与事实一致性、引用新鲜度衰减、AI 可见度测量工具与局限
+
+### 变更
+- 仓库更名为 seo-geo-orchestrator，文档内名称与仓库 URL 同步更新
+
 ## v1.1.0 (2026-12-17) - 全仓库一致性排查与子模块升级
 
 ### 新增
 - LICENSE（MIT）
 - agents/ 六个模块全部升级到 2026 规则基线：合规门禁、引用就绪度、AI 爬虫三分类、事实核查与测量口径
-- templates/ 与 data/ 模板加入合规与来源标注要求；用户画像模板升级为 v1.1，增加爬虫策略与引用抽样字段
+- templates/ 与 data/ 模板加入合规与来源标注要求；用户画像模板升级为 v1.2，增加爬虫策略与引用抽样字段
 
 ### 修正
 - keyword_agent 删除无数据源的机会分公式与编造搜索量输出格式
@@ -30,7 +39,7 @@
 - FAQ 富结果已于 2026-05-07 停显，移除相关打法；FAQ 正文价值保留
 - llms.txt 降级为非标准提案：Google Search 不使用，不再作为优化手段推荐
 - Core Web Vitals 更新为 LCP/INP/CLS 及现行阈值，FID 作废
-- 仓库地址修正为 github.com/LYmmt369/seo-orchestrator
+- 仓库地址修正为 github.com/LYmmt369/seo-geo-orchestrator
 - 删除无依据的 TOKEN 节省百分比承诺，数字统一标注为估算
 
 ### 删除
